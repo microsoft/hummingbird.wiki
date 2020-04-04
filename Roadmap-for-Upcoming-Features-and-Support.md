@@ -1,6 +1,6 @@
 # Planned Support 
 
-If you have an operator / input format / backend that you want us to add or you are interested in working on, please open an issue and we will make sure to have it in the roadmap!
+If you have an operator / input format / backend that you want us to add or you are interested in working on, please open an issue and we will consider it for the roadmap!
 
 * [Additional Operators ](##AdditionalOperators)
 * [Additional Input Formats](##AdditionalInputFormats)
