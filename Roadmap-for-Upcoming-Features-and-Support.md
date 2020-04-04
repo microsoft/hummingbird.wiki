@@ -1,5 +1,7 @@
 # Planned Support 
 
+***
+
 ## Operators
 
 Below is a list of operations that we plan to support.
@@ -71,7 +73,14 @@ Below is a list of operations that we plan to support.
 * **Text Featurizers**
   *  CountVectorizer
 
-## Frameworks
+***
+
+## Additional input formats
 
 * [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support
-* TVM support
+
+***
+
+## Additional backend support
+
+* [TVM](https://github.com/apache/incubator-tvm) support
