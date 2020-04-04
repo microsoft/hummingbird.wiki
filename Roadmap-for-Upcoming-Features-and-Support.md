@@ -73,5 +73,5 @@ Below is a list of operations that we plan to support.
 
 ## Frameworks
 
-* Onnx-ml integration
-* TVM integration
+* [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support
+* TVM support
