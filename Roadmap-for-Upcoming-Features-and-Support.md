@@ -1,8 +1,14 @@
 # Planned Support 
 
+If you have an operator / input format / backend that you want us to add or you are interested in working on, please open an issue and we will make sure to have it in the roadmap!
+
+* [Additional Operators ](##AdditionalOperators)
+* [Additional Input Formats](##AdditionalInputFormats)
+* [Additional Backend Support](##AdditionalBackendSupport)
+
 ***
 
-## Operators
+## Additional Operators
 
 Below is a list of operations that we plan to support.
 
@@ -75,12 +81,12 @@ Below is a list of operations that we plan to support.
 
 ***
 
-## Additional input formats
+## Additional Input Formats
 
 * [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support
 
 ***
 
-## Additional backend support
+## Additional Backend Support
 
 * [TVM](https://github.com/apache/incubator-tvm) support
