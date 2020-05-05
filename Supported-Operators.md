@@ -1,3 +1,5 @@
+# Tree-based operators
+
 ## scikit-learn
 * DecisionTreeClassifier
 * RandomForestClassifier
@@ -5,10 +7,10 @@
 * GradientBoostingClassifier
 * ExtraTreesClassifier
 
-# LightGBM
+## LightGBM
 * LGBMClassifier
 * LGBMRegressor
 
-# XGBoost
+## XGBoost
 * XGBClassifier
 * XGBRegressor
