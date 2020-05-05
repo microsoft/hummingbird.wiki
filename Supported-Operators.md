@@ -1,5 +1,3 @@
-# Supported Operators
-
 ## scikit-learn
 * DecisionTreeClassifier
 * RandomForestClassifier
