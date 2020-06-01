@@ -6,6 +6,8 @@
 * RandomForestRegressor
 * GradientBoostingClassifier
 * ExtraTreesClassifier
+* GradientBoostingClassifier
+* GradientBoostingRegressor
 
 ## LightGBM
 * LGBMClassifier
