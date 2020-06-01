@@ -17,6 +17,7 @@ Below is a list of operations that we plan to support.
 * RandomForestClassifier
 * RandomForestRegressor
 * GradientBoostingClassifier
+* GradientBoostingRegressor
 * ExtraTreesClassifier
 * XGBClassifier
 * XGBRegressor
@@ -24,7 +25,6 @@ Below is a list of operations that we plan to support.
 * LGBMRegressor
 
 #### Coming very soon:
-* GradientBoostingRegressor [Issue #11](https://github.com/microsoft/hummingbird/issues/11)
 * ExtraTreesRegressor [Issue #12](https://github.com/microsoft/hummingbird/issues/12)
 
 #### Underway: 
