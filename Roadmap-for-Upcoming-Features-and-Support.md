@@ -12,18 +12,18 @@ If you have an operator / input format / backend that you want us to add or you 
 
 Below is a list of operations that we plan to support.
 
-#### Existing support (from [_supported_operators.py](https://github.com/microsoft/hummingbird/blob/develop/hummingbird/_supported_operators.py)):
-* DecisionTreeClassifier
-* RandomForestClassifier
-* RandomForestRegressor
-* GradientBoostingClassifier
-* GradientBoostingRegressor
-* ExtraTreesClassifier
-* ExtraTreesRegressor
-* XGBClassifier
+#### Existing support (from [_supported_operators.py](https://github.com/microsoft/hummingbird/blob/master/hummingbird/ml/supported.py):
+* DecisionTreeClassifier,
+* RandomForestClassifier,
+* RandomForestRegressor,
+* GradientBoostingClassifier,
+* GradientBoostingRegressor,
+* ExtraTreesClassifier,
+* ExtraTreesRegressor,
+* LGBMClassifier,
+* LGBMRegressor,
+* XGBClassifier,
 * XGBRegressor
-* LGBMClassifier
-* LGBMRegressor
 
 
 #### Underway: 
