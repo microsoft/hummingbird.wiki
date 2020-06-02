@@ -12,7 +12,7 @@ If you have an operator / input format / backend that you want us to add or you 
 
 Below is a list of operations that we plan to support.
 
-#### Existing support (from [operators.py](https://github.com/microsoft/hummingbird/blob/master/hummingbird/ml/supported.py) ):
+#### Existing support (from [supported.py](https://github.com/microsoft/hummingbird/blob/master/hummingbird/ml/supported.py) ):
 * DecisionTreeClassifier,
 * RandomForestClassifier,
 * RandomForestRegressor,
