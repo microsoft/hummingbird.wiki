@@ -19,13 +19,12 @@ Below is a list of operations that we plan to support.
 * GradientBoostingClassifier
 * GradientBoostingRegressor
 * ExtraTreesClassifier
+* ExtraTreesRegressor
 * XGBClassifier
 * XGBRegressor
 * LGBMClassifier
 * LGBMRegressor
 
-#### Coming very soon:
-* ExtraTreesRegressor [Issue #12](https://github.com/microsoft/hummingbird/issues/12)
 
 #### Underway: 
 
