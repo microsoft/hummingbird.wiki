@@ -2,13 +2,13 @@
 
 ## scikit-learn
 * DecisionTreeClassifier
-* RandomForestClassifier
-* RandomForestRegressor
-* GradientBoostingClassifier
+* DecisionTreeRregressor
 * ExtraTreesClassifier
 * ExtraTreesRegressor
 * GradientBoostingClassifier
 * GradientBoostingRegressor
+* RandomForestClassifier
+* RandomForestRegressor
 
 ## LightGBM
 * LGBMClassifier
