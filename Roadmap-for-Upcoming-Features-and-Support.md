@@ -25,9 +25,6 @@ Below is a list of operations that we plan to support.
   *  SGDClassifier
   *  LogisticRegressionCV
 
-* **Classifiers: Trees**
-  *  HistGradientBoostingClassifier
-
 * **Classifiers: Other**
   *  MLPClassifier
   *  BernoulliNB
