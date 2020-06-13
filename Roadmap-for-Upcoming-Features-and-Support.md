@@ -16,7 +16,7 @@ Below is a list of operations that we plan to support.
 
 #### Underway: 
 
-* **Classifiers: Linear**
+* **Classifiers: Linear  -  ([Issue #125](https://github.com/microsoft/hummingbird/issues/125))**
   *  LinearRegression
   *  LogisticRegression
   *  LinearSVC
@@ -31,7 +31,7 @@ Below is a list of operations that we plan to support.
   *  GaussianNB
   *  MultinomialNB
 
-* **Feature Selectors**
+* **Feature Selectors  -  ([Issue #134](https://github.com/microsoft/hummingbird/issues/134))**
   *  SelectKBest
   *  VarianceThreshold
   *  SelectPercentile
@@ -42,7 +42,7 @@ Below is a list of operations that we plan to support.
   *  TruncatedSVD
   *  FastICA
 
-* **Feature Pre-processing: One-to-One**
+* **Feature Pre-processing: One-to-One  -  ([Issue #133](https://github.com/microsoft/hummingbird/issues/133))**
   *  SimpleImputer
   *  MissingIndicator
   *  ColumnTransformer
@@ -54,7 +54,7 @@ Below is a list of operations that we plan to support.
   *  KBinsDiscretizer
 
 * **Feature Pre-processing: Other**
-  *  Normalizer
+  *  Normalizer - ([Issue #126](https://github.com/microsoft/hummingbird/issues/126))
   *  PolynomialFeatures
   *  OneHotEncoder
   *  LabelEncoder
@@ -67,7 +67,7 @@ Below is a list of operations that we plan to support.
 
 ## Additional Input Formats
 
-* [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support
+* [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support [(Issue #69)](https://github.com/microsoft/hummingbird/issues/69)
 
 ***
 
