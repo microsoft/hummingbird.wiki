@@ -56,7 +56,7 @@ Below is a list of operations that we plan to support.
 * **Feature Pre-processing: Other**
   *  Normalizer - ([Issue #126](https://github.com/microsoft/hummingbird/issues/126))
   *  PolynomialFeatures
-  *  OneHotEncoder
+  *  OneHotEncoder  -  ([Issue #136](https://github.com/microsoft/hummingbird/issues/136))
   *  LabelEncoder
   *  FeatureHasher
 
