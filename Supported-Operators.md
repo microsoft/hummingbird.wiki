@@ -8,6 +8,7 @@
  * GradientBoostingClassifier
  * GradientBoostingRegressor
  * HistGradientBoostingClassifier
+ * HistGradientBoostingRegressor
  * RandomForestClassifier
  * RandomForestRegressor
  * LGBMClassifier
