@@ -11,10 +11,6 @@
  * HistGradientBoostingRegressor
  * RandomForestClassifier
  * RandomForestRegressor
- * LGBMClassifier
- * LGBMRegressor
- * XGBClassifier
- * XGBRegressor
 
 ## LightGBM
 * LGBMClassifier
