@@ -16,14 +16,7 @@ Below is a list of operations that we plan to support.
 
 #### Underway: 
 
-* **Classifiers: Linear  -  ([Issue #125](https://github.com/microsoft/hummingbird/issues/125))**
-  *  LinearRegression
-  *  LogisticRegression
-  *  LinearSVC
-  *  SVC
-  *  NuSVC
-  *  SGDClassifier
-  *  LogisticRegressionCV
+
 
 * **Classifiers: Other  - ([Issue #153](https://github.com/microsoft/hummingbird/issues/153))**
   *  MLPClassifier
@@ -54,7 +47,6 @@ Below is a list of operations that we plan to support.
   *  KBinsDiscretizer
 
 * **Feature Pre-processing: Other**
-  *  Normalizer - ([Issue #126](https://github.com/microsoft/hummingbird/issues/126))
   *  PolynomialFeatures
   *  OneHotEncoder  -  ([Issue #136](https://github.com/microsoft/hummingbird/issues/136))
   *  LabelEncoder
@@ -63,11 +55,6 @@ Below is a list of operations that we plan to support.
 * **Text Featurizers**
   *  CountVectorizer
 
-***
-
-## Additional Input Formats
-
-* [Onnx-ml](https://github.com/onnx/onnx/blob/master/docs/Operators-ml.md) support [(Issue #69)](https://github.com/microsoft/hummingbird/issues/69)
 
 ***
 
