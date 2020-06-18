@@ -25,7 +25,7 @@ Below is a list of operations that we plan to support.
   *  SGDClassifier
   *  LogisticRegressionCV
 
-* **Classifiers: Other**
+* **Classifiers: Other  - ([Issue #153](https://github.com/microsoft/hummingbird/issues/153))**
   *  MLPClassifier
   *  BernoulliNB
   *  GaussianNB
