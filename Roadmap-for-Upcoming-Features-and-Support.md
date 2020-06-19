@@ -48,7 +48,7 @@ Below is a list of operations that we plan to support.
 * **Feature Pre-processing: Other**
   *  PolynomialFeatures
   *  OneHotEncoder  -  ([Issue #136](https://github.com/microsoft/hummingbird/issues/136))
-  *  LabelEncoder
+  *  LabelEncoder - ([Issue #160](https://github.com/microsoft/hummingbird/issues/134))
   *  FeatureHasher
 
 * **Text Featurizers**
