@@ -54,7 +54,9 @@ Below is a list of operations that we plan to support.
 * **Text Featurizers**
   *  CountVectorizer
 
-
+#### Other features requested:
+* TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
+ 
 ***
 
 ## Additional Backend Support
