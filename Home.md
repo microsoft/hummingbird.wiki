@@ -1,1 +1,3 @@
-# [Roadmap for Upcoming Features and Support](https://github.com/microsoft/hummingbird/wiki/Roadmap-for-Upcoming-Features-and-Support)
+### [Roadmap for Upcoming Features and Support](https://github.com/microsoft/hummingbird/wiki/Roadmap-for-Upcoming-Features-and-Support)
+### [Supported Operators](https://github.com/microsoft/hummingbird/wiki/Supported-Operators)
+
