@@ -25,6 +25,10 @@
 
 ### Preprocessing
 * Normalizer
+*  RobustScaler
+*  MaxAbsScaler
+*  MinMaxScaler
+*  StandardScaler
 
 
 # LightGBM
