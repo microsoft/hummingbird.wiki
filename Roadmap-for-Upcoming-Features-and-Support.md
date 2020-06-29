@@ -38,10 +38,6 @@ Below is a list of operations that we plan to support.
   *  SimpleImputer
   *  MissingIndicator
   *  ColumnTransformer
-  *  RobustScaler -  ([Issue #137](https://github.com/microsoft/hummingbird/issues/137), includes all 4 scalers in this list)
-  *  MaxAbsScaler
-  *  MinMaxScaler
-  *  StandardScaler
   *  Binarizer
   *  KBinsDiscretizer
 
