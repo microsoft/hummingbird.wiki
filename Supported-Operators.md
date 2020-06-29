@@ -33,6 +33,7 @@
 
 # LightGBM
 * LGBMClassifier
+* LGBMRanker
 * LGBMRegressor
 
 # XGBoost
