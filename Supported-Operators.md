@@ -9,6 +9,7 @@
  * GradientBoostingRegressor
  * HistGradientBoostingClassifier
  * HistGradientBoostingRegressor
+ * IsolationForest
  * RandomForestClassifier
  * RandomForestRegressor
 
@@ -25,10 +26,11 @@
 
 ### Preprocessing
 * Normalizer
-*  RobustScaler
-*  MaxAbsScaler
-*  MinMaxScaler
-*  StandardScaler
+* OneHotEncoder
+* RobustScaler
+* MaxAbsScaler
+* MinMaxScaler
+* StandardScaler
 
 
 # LightGBM
