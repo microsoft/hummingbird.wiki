@@ -46,7 +46,7 @@ Below is a list of operations that we plan to support.
   *  FeatureHasher
 
 * **Text Featurizers**
-  *  CountVectorizer
+  *  CountVectorizer ([Issue #203](https://github.com/microsoft/hummingbird/issues/203))
 
 #### Other features requested:
 * TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
