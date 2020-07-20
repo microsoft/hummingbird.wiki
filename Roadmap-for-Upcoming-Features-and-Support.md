@@ -25,7 +25,6 @@ Below is a list of operations that we plan to support.
 
 * **Feature Selectors  -  ([Issue #134](https://github.com/microsoft/hummingbird/issues/134))**
   *  SelectKBest
-  *  VarianceThreshold
   *  SelectPercentile
 
 * **Matrix Decomposition**
@@ -43,7 +42,6 @@ Below is a list of operations that we plan to support.
 
 * **Feature Pre-processing: Other**
   *  PolynomialFeatures
-  *  OneHotEncoder  -  ([Issue #136](https://github.com/microsoft/hummingbird/issues/136))
   *  LabelEncoder - ([Issue #160](https://github.com/microsoft/hummingbird/issues/134))
   *  FeatureHasher
 
