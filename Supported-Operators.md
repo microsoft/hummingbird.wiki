@@ -32,6 +32,9 @@
 * MinMaxScaler
 * StandardScaler
 
+# Feature Selectors 
+  *  SelectKBest (for some functions)
+  *  VarianceThreshold
 
 # LightGBM
 * LGBMClassifier
