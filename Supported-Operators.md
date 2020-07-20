@@ -32,7 +32,7 @@
 * MinMaxScaler
 * StandardScaler
 
-# Feature Selectors 
+### Feature Selectors 
   *  SelectKBest (for some functions)
   *  VarianceThreshold
 
