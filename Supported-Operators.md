@@ -47,5 +47,9 @@
 * XGBRegressor
 
 # ONNX.ML
+* ArrayFeatureExtractor
+* Linear Classifier/Regressor
+* Normalizer
+* Scaler
 * TreeEnsembleClassifier
 * TreeEnsembleRegressor
