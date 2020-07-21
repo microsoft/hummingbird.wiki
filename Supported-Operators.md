@@ -43,6 +43,7 @@
 
 # XGBoost
 * XGBClassifier
+* XBGRanker
 * XGBRegressor
 
 # ONNX.ML
