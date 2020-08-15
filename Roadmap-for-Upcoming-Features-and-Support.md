@@ -55,4 +55,4 @@ Below is a list of operations that we plan to support.
 
 ## Additional Backend Support
 
-* [TVM](https://github.com/apache/incubator-tvm) support
+* [TVM](https://github.com/apache/incubator-tvm) support [[Issue @232](https://github.com/microsoft/hummingbird/issues/232)]
