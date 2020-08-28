@@ -25,6 +25,7 @@
 * SVC
 
 ### Preprocessing
+* Binarizer
 * Normalizer
 * OneHotEncoder
 * RobustScaler
