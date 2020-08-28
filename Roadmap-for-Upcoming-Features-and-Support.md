@@ -37,7 +37,6 @@ Below is a list of operations that we plan to support.
   *  SimpleImputer
   *  MissingIndicator
   *  ColumnTransformer
-  *  Binarizer
   *  KBinsDiscretizer
 
 * **Feature Pre-processing: Other**
