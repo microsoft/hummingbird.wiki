@@ -24,6 +24,12 @@
 * NuSVC
 * SVC
 
+### Classifiers: Other
+  *  MLPClassifier
+  *  BernoulliNB
+  *  GaussianNB
+  *  MultinomialNB
+
 ### Preprocessing
 * Binarizer
 * Normalizer
@@ -34,8 +40,16 @@
 * StandardScaler
 
 ### Feature Selectors 
-  *  SelectKBest (for some functions)
+  *  SelectPercentile
+  *  SelectKBest 
   *  VarianceThreshold
+
+### Feature Pre-processing: One-to-One
+  *  SimpleImputer
+  *  MissingIndicator
+
+### Feature Pre-processing: Other
+  *  PolynomialFeatures
 
 # LightGBM
 * LGBMClassifier
