@@ -13,7 +13,7 @@
  * RandomForestClassifier
  * RandomForestRegressor
 
-### Linear-methods
+### Linear methods
 * LinearRegression
 * LinearSVC
 * LogisticRegression
