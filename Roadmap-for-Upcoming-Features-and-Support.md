@@ -16,31 +16,17 @@ Below is a list of operations that we plan to support.
 #### Underway: 
 
 
-
-* **Classifiers: Other  - ([Issue #153](https://github.com/microsoft/hummingbird/issues/153))**
-  *  MLPClassifier
-  *  BernoulliNB
-  *  GaussianNB
-  *  MultinomialNB
-
-* **Feature Selectors  -  ([Issue #134](https://github.com/microsoft/hummingbird/issues/134))**
-  *  SelectKBest
-  *  SelectPercentile
-
-* **Matrix Decomposition**
+* **Matrix Decomposition** ([Issue #270](https://github.com/microsoft/hummingbird/issues/270))**
   *  PCA
   *  KernelPCA
   *  TruncatedSVD
   *  FastICA
 
 * **Feature Pre-processing: One-to-One**
-  *  SimpleImputer
-  *  MissingIndicator
-  *  ColumnTransformer
+  *  ColumnTransformer   (currently this works for pipelines and single inputs only)
   *  KBinsDiscretizer
 
 * **Feature Pre-processing: Other**
-  *  PolynomialFeatures
   *  LabelEncoder - ([Issue #160](https://github.com/microsoft/hummingbird/issues/134))
   *  FeatureHasher
 
