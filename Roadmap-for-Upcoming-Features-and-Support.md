@@ -16,7 +16,7 @@ Below is a list of operations that we plan to support.
 #### Underway: 
 
 
-* **Matrix Decomposition** ([Issue #270](https://github.com/microsoft/hummingbird/issues/270))**
+* **Matrix Decomposition** ([Issue #270](https://github.com/microsoft/hummingbird/issues/270))
   *  PCA
   *  KernelPCA
   *  TruncatedSVD
