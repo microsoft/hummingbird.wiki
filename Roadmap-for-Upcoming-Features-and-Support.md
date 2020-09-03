@@ -16,12 +16,6 @@ Below is a list of operations that we plan to support.
 #### Underway: 
 
 
-* **Matrix Decomposition** ([Issue #270](https://github.com/microsoft/hummingbird/issues/270))
-  *  PCA
-  *  KernelPCA
-  *  TruncatedSVD
-  *  FastICA
-
 * **Feature Pre-processing: One-to-One**
   *  ColumnTransformer   (currently this works for pipelines and single inputs only)
   *  KBinsDiscretizer
