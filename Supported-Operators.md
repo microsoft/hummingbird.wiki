@@ -39,6 +39,12 @@
 * MinMaxScaler
 * StandardScaler
 
+### Matrix Decomposition
+  *  PCA
+  *  KernelPCA
+  *  TruncatedSVD
+  *  FastICA
+
 ### Feature Selectors 
   *  SelectPercentile
   *  SelectKBest 
