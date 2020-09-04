@@ -25,9 +25,10 @@
 * SVC
 
 ### Classifiers: Other
-  *  MLPClassifier
   *  BernoulliNB
   *  GaussianNB
+  *  MLPClassifier
+  *  MLPRegressor
   *  MultinomialNB
 
 ### Preprocessing
