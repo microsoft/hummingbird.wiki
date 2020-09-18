@@ -70,7 +70,8 @@
 
 # ONNX.ML
 * ArrayFeatureExtractor
-* Linear Classifier/Regressor
+* LinearClassifier
+* LinearRegressor
 * Normalizer
 * Scaler
 * TreeEnsembleClassifier
