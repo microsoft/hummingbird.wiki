@@ -32,6 +32,7 @@ Below is a list of operations that we plan to support.
  
 ***
 
-## Additional Backend Support
+## Additional Support
 
-* [TVM](https://github.com/apache/incubator-tvm) support [[Issue @232](https://github.com/microsoft/hummingbird/issues/232)]
+* [TVM](https://github.com/apache/incubator-tvm) support [[Issue #232](https://github.com/microsoft/hummingbird/issues/232)]
+* [SparkML](https://spark.apache.org/docs/latest/api/python/pyspark.ml.html) support [[Issue #299](https://github.com/microsoft/hummingbird/issues/299)]
