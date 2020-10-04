@@ -27,6 +27,8 @@
 ### Classifiers: Other
   *  BernoulliNB
   *  GaussianNB
+  *  KNeighborsClassifier
+  *  KNeighborsRegressor
   *  MLPClassifier
   *  MLPRegressor
   *  MultinomialNB
