@@ -78,3 +78,9 @@
 * Scaler
 * TreeEnsembleClassifier
 * TreeEnsembleRegressor
+
+
+# SparkML
+* Bucketizer
+* VectorAssembler
+* LogisticRegressionModel
