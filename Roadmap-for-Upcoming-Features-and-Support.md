@@ -21,7 +21,6 @@ Below is a list of operations that we plan to support.
   *  KBinsDiscretizer
 
 * **Feature Pre-processing: Other**
-  *  LabelEncoder - ([Issue #160](https://github.com/microsoft/hummingbird/issues/160))
   *  FeatureHasher
 
 * **Text Featurizers**
