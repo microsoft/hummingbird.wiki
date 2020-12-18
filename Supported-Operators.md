@@ -35,6 +35,7 @@
 
 ### Preprocessing
 * Binarizer
+* LabelEncoder
 * Normalizer
 * OneHotEncoder
 * RobustScaler
@@ -72,6 +73,7 @@
 
 # ONNX.ML
 * ArrayFeatureExtractor
+* LabelEncoder (ints only for now)
 * LinearClassifier
 * LinearRegressor
 * Normalizer
