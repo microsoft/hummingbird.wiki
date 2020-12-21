@@ -73,6 +73,7 @@
 
 # ONNX.ML
 * ArrayFeatureExtractor
+* FeatureVectorizer
 * LabelEncoder (ints only for now)
 * LinearClassifier
 * LinearRegressor
