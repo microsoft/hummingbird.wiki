@@ -28,6 +28,7 @@ Below is a list of operations that we plan to support.
 
 #### Other features requested:
 * TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
+* MultiOutputRegressor ([Issue #400](https://github.com/microsoft/hummingbird/issues/400))
  
 ***
 
