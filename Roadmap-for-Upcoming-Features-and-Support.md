@@ -28,11 +28,9 @@ Below is a list of operations that we plan to support.
 
 #### Other features requested:
 * TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
-* MultiOutputRegressor ([Issue #400](https://github.com/microsoft/hummingbird/issues/400))
  
 ***
 
 ## Additional Support
 
-* [TVM](https://github.com/apache/incubator-tvm) support [[Issue #232](https://github.com/microsoft/hummingbird/issues/232)]
 * Integrate XGBoost support with ONNX-ML [[Issue #320](https://github.com/microsoft/hummingbird/issues/320)] (similar to the [LightGBM integration](https://cloudblogs.microsoft.com/opensource/2020/09/29/accelerate-machine-learning-models-gpu-onnx-runtime-hummingbird/))
