@@ -72,13 +72,25 @@
 * XGBRegressor
 
 # ONNX.ML
+* Abs
+* Add
 * ArrayFeatureExtractor
-* FeatureVectorizer
-* LabelEncoder (ints only for now)
+* Binarizer
+* Cast
+* Concat
+* Div
+* LabelEncoder
+* Less
 * LinearClassifier
 * LinearRegressor
+* Mul
+* Neg
 * Normalizer
+* OneHotEncoder
+* Reshape
+* Sum
 * Scaler
+* SVMClassifier
 * TreeEnsembleClassifier
 * TreeEnsembleRegressor
 
