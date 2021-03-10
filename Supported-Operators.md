@@ -79,6 +79,7 @@
 * Cast
 * Concat
 * Div
+* Imputer
 * LabelEncoder
 * Less
 * LinearClassifier
