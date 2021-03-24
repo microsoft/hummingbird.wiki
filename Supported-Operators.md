@@ -18,9 +18,11 @@
 * LinearSVC
 * LogisticRegression
 * LogisticRegressionCV
+* RidgeCV
 * SGDClassifier
 
 ### SVM
+* LinearSVR
 * NuSVC
 * SVC
 
