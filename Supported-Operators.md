@@ -15,13 +15,13 @@
 
 ### Linear methods
 * LinearRegression
-* LinearSVC
 * LogisticRegression
 * LogisticRegressionCV
 * RidgeCV
 * SGDClassifier
 
 ### SVM
+* LinearSVC
 * LinearSVR
 * NuSVC
 * SVC
