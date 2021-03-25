@@ -28,6 +28,7 @@
 
 ### Clustering
   * KMeans
+  * MeanShift
 
 ### Classifiers: Other
   *  BernoulliNB
