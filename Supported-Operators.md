@@ -26,6 +26,9 @@
 * NuSVC
 * SVC
 
+### Clustering
+  * KMeans
+
 ### Classifiers: Other
   *  BernoulliNB
   *  GaussianNB
@@ -62,6 +65,13 @@
 
 ### Feature Pre-processing: Other
   *  PolynomialFeatures
+
+### Other
+  * FeatureUnion
+  * ColumnTransformer
+  * Pipeline
+  * StackingClassifier
+  * StackingRegressor
 
 # LightGBM
 * LGBMClassifier
