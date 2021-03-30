@@ -69,8 +69,10 @@
 
 ### Other
   * FeatureUnion
+  * GridSearchCV
   * ColumnTransformer
   * Pipeline
+  * RandomizedGridSearchCV
   * StackingClassifier
   * StackingRegressor
 
