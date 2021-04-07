@@ -25,6 +25,7 @@
 * LinearSVR
 * NuSVC
 * SVC
+* SVR
 
 ### Clustering
   * KMeans
