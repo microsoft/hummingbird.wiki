@@ -115,3 +115,6 @@
 * Bucketizer
 * VectorAssembler
 * LogisticRegressionModel
+
+# Prophet
+* Trend prediction
