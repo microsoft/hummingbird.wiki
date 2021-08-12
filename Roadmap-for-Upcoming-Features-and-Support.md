@@ -28,6 +28,7 @@ Below is a list of operations that we plan to support.
 
 #### Other features requested:
 * TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
+* lightgbm.Booster - ([Issue #539](https://github.com/microsoft/hummingbird/issues/539))
  
 ***
 
