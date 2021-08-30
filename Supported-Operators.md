@@ -77,6 +77,7 @@
   * StackingRegressor
 
 # LightGBM
+* Booster
 * LGBMClassifier
 * LGBMRanker
 * LGBMRegressor
