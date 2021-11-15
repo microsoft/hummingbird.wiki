@@ -55,6 +55,9 @@
   *  TruncatedSVD
   *  FastICA
 
+### Cross Decomposition
+  *  PLS Regression
+
 ### Feature Selectors 
   *  SelectPercentile
   *  SelectKBest 
