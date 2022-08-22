@@ -30,6 +30,7 @@ Below is a list of operations that we plan to support.
 * TfidfTransformer - ([Issue #164](https://github.com/microsoft/hummingbird/issues/164))
 * lightgbm.Booster - ([Issue #539](https://github.com/microsoft/hummingbird/issues/539))
 * NGBRegressor - ([Issue #546](https://github.com/microsoft/hummingbird/issues/546))
+* Lasso, Ridge and ElasticNet  - ([Issue #624](https://github.com/microsoft/hummingbird/issues/624))
  
 ***
 
