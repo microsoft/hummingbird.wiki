@@ -18,7 +18,10 @@
 * LogisticRegression
 * LogisticRegressionCV
 * RidgeCV
+* Ridge
 * SGDClassifier
+* Lasso
+* ElasticNet
 
 ### SVM
 * LinearSVC
@@ -78,6 +81,7 @@
   * RandomizedGridSearchCV
   * StackingClassifier
   * StackingRegressor
+  * PLSRegressor
 
 # LightGBM
 * Booster
