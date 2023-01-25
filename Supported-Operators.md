@@ -73,6 +73,9 @@
 ### Feature Pre-processing: Other
   *  PolynomialFeatures
 
+### Mixture
+  * BayesianGaussianMixture
+
 ### Other
   * FeatureUnion
   * GridSearchCV
